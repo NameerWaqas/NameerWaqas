@@ -1,23 +1,32 @@
 # Hi, I’m Nameer Waqas
 
-I’m a software engineer at **Rewaa**. I started out building point-of-sale software for retailers in Saudi Arabia. These days I work on **Arabic voice AI**.
+I’m a **full-stack software engineer at Rewaa**. I build retail software, backend services, and cloud infrastructure. My current focus is **real-time voice AI in Saudi Arabic**.
 
 [LinkedIn](https://www.linkedin.com/in/nameerwaqas/) · [LeetCode](https://leetcode.com/u/nameerwaqas/) · [Public repositories](https://github.com/NameerWaqas?tab=repositories)
 
-## When should a voice agent stop talking?
+## What I’ve built
 
-A caller says “yes” halfway through a question. Sometimes that’s the answer. Sometimes it just means “I’m listening.” I’m interested in how an agent can keep listening while it speaks, catch the answer, and decide when to give the caller the floor.
+**Point of sale and payments**  
+I’ve worked on the checkout flow from product lookup to receipt printing. When two tills share a payment terminal, they need to agree on which one controls it. I moved session tracking to the server so the previous till knows when to disconnect.
 
-I helped bring a Saudi Arabic voice agent into production. My work spans the release pipeline, real-time audio with Python and LiveKit, and the record a salesperson sees in the CRM after a call.
+**Backend services and data migrations**  
+I helped move customer records and balances out of a monolith while keeping the accounting system in sync. I also built migration checks that compared individual discounts and payments, catching discrepancies that row counts alone could miss.
 
-## Before voice AI
+**Cloud infrastructure and developer tools**  
+I built an AWS pipeline for repairing production data. Engineers could propose a fix in a pull request, review the exact code together, and run the approved change inside the private network.
 
-- **Retail and payments** · I moved payment terminal session tracking to the server so that when one till took over a terminal, the previous till knew to disconnect.
-- **Data migrations** · I built the point-of-sale part of a migration that moved merchants onto a shared database, with checkpoints so interrupted runs could resume.
-- **Developer tools** · I built a pipeline that let engineers submit production data repairs as code, review them in pull requests, and run them in a controlled AWS environment.
+**Voice AI · Current focus**  
+I helped bring a Saudi Arabic voice agent into production. I work on how the agent listens while speaking, when it should yield to a caller, and how it records the outcome in the CRM.
 
-## On my own time
+## Tools I work with
 
-I spent two weekends writing a small retrieval engine from scratch in Python. I split documents into chunks, generated embeddings, and searched them by cosine distance in PostgreSQL with pgvector. I wanted to see exactly what a managed search service had been doing for me.
+| Area | Technologies |
+| --- | --- |
+| Web and backend | TypeScript, Angular, React, Node.js, NestJS |
+| Data and search | PostgreSQL, MySQL, Redis, OpenSearch |
+| Cloud and automation | AWS CDK, Azure, Terraform, GitHub Actions |
+| Applied AI | Python, FastAPI, LiveKit, pgvector |
 
-Two earlier projects you can explore here are [ML Guru](https://github.com/NameerWaqas/machine-learning-guru), an interactive machine learning app, and a [sorting algorithm visualizer](https://github.com/NameerWaqas/algorithms-simulator).
+## Side projects
+
+I like building small tools to see how things work. I’ve made a [sorting algorithm visualizer](https://github.com/NameerWaqas/algorithms-simulator), built an [interactive machine learning app](https://github.com/NameerWaqas/machine-learning-guru), and spent two weekends writing a retrieval engine from scratch with Python and pgvector.
