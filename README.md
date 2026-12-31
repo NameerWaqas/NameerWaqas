@@ -1,7 +1,7 @@
 # Hi,
 I’m a **software engineer focused on applied AI** at Rewaa. I currently build real-time voice agents that speak Saudi Arabic. My background is in retail software, backend services, and cloud infrastructure.
 
-[LinkedIn](https://www.linkedin.com/in/nameerwaqas/) · [LeetCode](https://leetcode.com/u/nameerwaqas/) · [Public repositories](https://github.com/NameerWaqas?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/nameerwaqas/)  · [Public repositories](https://github.com/NameerWaqas?tab=repositories)
 
 ## What I’ve built
 
